@@ -1,3 +1,4 @@
+# re-register lab workflow for dispatch
 name: sheng macOS lab
 
 on:
